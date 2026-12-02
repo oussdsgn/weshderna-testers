@@ -21,7 +21,7 @@ The app shows REAL, live data. Some actions write to it and other people would s
 Language: the app has its own language picker (English, Français, العربية), separate from the
 phone's language. In onboarding, or later with the language chip described below, pick:
 - Arabic if your persona's locale is Arabic (check that the whole app reads right to left),
-- French if your persona id is malik,
+- French if your persona id is malik or malik13,
 - English otherwise.
 
 ## What to check (in this order, within your budget)
